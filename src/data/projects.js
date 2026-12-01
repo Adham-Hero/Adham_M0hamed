@@ -113,6 +113,35 @@ const projects = [
     github: "",
     demo: "https://adham-hero.github.io/Calc_Your_GPA/",
   },
+  {
+    id: 6,
+    title: {
+      en: "Z2A Store — Full-Stack E-Commerce Platform",
+      ar: "Z2A Store — متجر إلكتروني متكامل",
+    },
+    description: {
+      en: "A bilingual full-stack e-commerce platform built with React, Node.js, Express, and MongoDB. Features include an admin dashboard with role-based access, product and category management, advanced image cropping, shopping cart, order management, automated customer and store email notifications, a video-based hero section, and responsive Arabic/English interfaces.",
+      ar: "منصة تجارة إلكترونية متكاملة تدعم العربية والإنجليزية، تم تطويرها باستخدام React وNode.js وExpress وMongoDB. تتضمن لوحة تحكم إدارية بصلاحيات مختلفة، وإدارة المنتجات والتصنيفات، وأداة متقدمة لقص الصور، وسلة مشتريات، وإدارة الطلبات، وإشعارات بريد إلكتروني تلقائية للعملاء والمتجر، وواجهة رئيسية بخلفية فيديو، مع تصميم متجاوب لجميع الأجهزة.",
+    },
+    image: "/images/projects/z2a.jpg",
+    technologies: [
+      "React",
+      "Vite",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Mongoose",
+      "JWT",
+      "REST API",
+      "Nodemailer",
+      "CSS3",
+      "Vercel",
+    ],
+    github: "",
+    demo: "https://a2-z-store-hazel.vercel.app/",
+  },
 ];
+
+
 
 export default projects;
